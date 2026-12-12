@@ -23,7 +23,7 @@
   "license": "ISC",
   "dependencies": {
     "express": "^4.21.2",
-    "mongoose": "^8.13.1"
+    "mongoose": "^9.13.4"
   },
   "overrides": {
     "qs": "6.14.2"
